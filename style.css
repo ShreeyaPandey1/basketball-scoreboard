@@ -1,0 +1,80 @@
+*{
+    --bg: #132440;
+    --fnt: #9ea6ba;
+
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: #c5abab;
+}
+
+.container {
+    min-height: 65vh;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 28px 0;
+    align-items: center;
+}
+.team{
+    width: 300px;
+    padding: 20px;
+
+}
+.teamname{
+    margin: 0; 
+    text-align: center;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 60px;
+    color: #EEEEEE;
+}
+.teamscore{
+    background: #080001;
+    width: 170px; 
+    border-radius: 5px;
+    text-align: center;
+    font-size: 90px;
+    line-height: 126px;
+    margin: 40px auto; 
+    padding: 20px 10px 10px 10px; 
+    color: #8e1e33;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+
+}
+.addpoints{
+    text-align: center;
+}
+.points{
+    background: var(--bg);
+    margin: 0 10px; 
+    font-size: 18px;
+    font-weight: 400;
+    border: 2px solid var(--fnt);
+    border-radius: 5px;
+    width: 45px;
+    height: 45px;
+    color: var(--fnt);
+}
+
+#newgame{
+    display: block;
+    color: var(--bg);
+    font-weight: bold;
+    font-size: 20px;
+    width: 200px;
+    border-radius: 5px;
+    background: var(--fnt);
+    border: 2px solid white;
+    padding: 9px 19px;
+    margin: 50px auto 20px auto;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+
+}
+
+.points-btn:hover,
+#newgame:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
